@@ -1,0 +1,11 @@
+{
+  "title": "StockGo – Sistema de gestión de inventario.",
+  "description": "Gestiona inventario de productos Apple para pequeñas y medianas tiendas, con búsqueda, alertas de stock y registro de entradas y salidas.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
