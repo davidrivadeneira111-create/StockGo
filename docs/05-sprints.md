@@ -1,25 +1,21 @@
-# Sprint 1 – StockGo
+## Justificación de los cambios respecto a Figma
 
-## Objetivo
-Implementar y publicar una aplicación funcional que permita consultar el inventario y registrar movimientos de productos.
+| Cambio realizado | Dato o evidencia que lo justifica |
+|---|---|
+| Navegación de movimientos | La revisión técnica inicial identificó problemas de acceso a esta sección. Se corrigió la navegación y la consulta del historial. |
+| Consulta de proveedores | Se identificó que la sección no funcionaba correctamente. Se incorporó un directorio consultable con búsqueda. |
+| Reportes | La revisión inicial detectó problemas de funcionamiento. Se habilitó la consulta y el filtrado por períodos. |
+| Alertas de inventario | En el Progreso 2, 11 de 26 participantes (42,3 %) calificaron la utilidad de las alertas con 3 o menos sobre 5. |
+| Registro de movimientos | En el Progreso 2, 15 de 26 participantes (57,7 %) calificaron la facilidad de registro con 3 o menos. Se incorporaron validaciones de cantidades. |
+| Persistencia de datos | Una prueba técnica confirmó que el stock aumentó de 18 a 19 unidades y conservó el cambio después de recargar la página. |
+| Exportación CSV | La revisión inicial detectó un problema de exportación. Después de corregirlo, se comprobó la descarga del archivo. |
+| Centro de ayuda | Se detectó que el acceso a la guía no funcionaba correctamente. Se habilitó su apertura. |
+| Diseño visual | Se conservó la identidad del prototipo para mantener la familiaridad y continuidad con el trabajo del Progreso 2. |
 
-## Historias de usuario
-- Como administrador, quiero iniciar sesión para acceder al sistema.
-- Como encargado, quiero buscar productos por nombre o SKU para consultar sus existencias.
-- Como encargado, quiero registrar entradas y salidas para mantener actualizado el stock.
-- Como administrador, quiero consultar movimientos, proveedores y reportes para gestionar el inventario.
+## Fuentes de evidencia
 
-## Comparación con Figma
-Se conservó la estructura del menú lateral, los colores, el panel general y la presentación del inventario. Se incorporaron funcionalidades de navegación, almacenamiento local y validación de movimientos.
+- Encuesta del Progreso 2: 26 respuestas en las preguntas citadas.
+- Informe del Progreso 2 disponible en la carpeta docs.
+- Pruebas técnicas realizadas durante el Sprint 1.
 
-## Pruebas y correcciones
-En una revisión técnica inicial de 18 funcionalidades se identificaron 7 puntos por corregir. Se corrigieron Movimientos, Proveedores, Reportes, Notificaciones, Centro de ayuda, exportación CSV y persistencia de datos.
-
-Se verificó una entrada de un producto que aumentó el stock de 18 a 19 unidades. Después de recargar la página, se conservó el cambio. Una salida posterior devolvió el stock a 18 unidades. También se comprobó que una salida superior al stock disponible fuera rechazada.
-
-Estos resultados corresponden a pruebas técnicas asistidas por IA, no a una nueva evaluación con usuarios.
-
-## Cierre del Sprint 1
-Se publicó StockGo y se integró su código fuente en GitHub. El flujo principal funciona desde el navegador. La versión actual conserva los datos localmente; la sincronización entre dispositivos queda fuera del alcance de este sprint.
-
-Aplicación: https://ship-decor-82931577.figma.site/
+Los resultados técnicos no representan una nueva evaluación con usuarios.
